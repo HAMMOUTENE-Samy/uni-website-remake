@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formations - Département informatique - Université d'Alger 1</title>
+    <meta name="Description" content="Département informatique de l'université d'Alger 1 Benyoucef-Benkhedda, formations, liste des etudiants,liste des  professeurs, clubs estudiantins, contact.">
+    <link rel="icon" type="image/png" href="img/Logo-univ-alger-1.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer"/> 
+</head>
+<body>
+    <header class="topbar">
+        <a href="accueil.html"><img class="logouniv" src="img/Logo-univ-alger-1.png" alt="logo de l'université"></a>
+        <nav class="navbar">
+        
+        <div id="mySidenav" class="sidenav">
+            <a id="closeBtn" href="#" class="close">×</a>
+
+            <div class="menu-item">
+                <a href="accueil.html">Accueil</a>
+                <div class="dropdown-content">
+                    <a href="clubs-estudiantins-de-l'université-d'Alger-1.html">Clubs estudiantins</a>
+                    <a href="depos-candidature.html">Déposer candidature</a>
+                </div>
+            </div>
+            <div class="menu-item">
+                <a href="formations.html" class="active">Formations</a>
+                <div class="dropdown-content">
+                    <a href="emploi-du-temps.html">Emplois du temps</a>
+                    <a href="listes-des-etudiants.html">liste des étudiants</a>
+                </div>
+            </div>
+            <div class="menu-item"><a href="professeurs.html">Nos professeurs</a></div>
+            <div class="menu-item"><a href="contact.html">Nous contacter</a></div>
+        
+        </div>
+
+        <a href="#" id="openBtn">
+            <span class="burger-icon">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+        </a>
+           
+        </nav>
+    </header>
+
+    <main class="mainpadding">
+        <article>
+            <h1 class="bigh1">Les formations :</h1>
+            <section class="formations">
+                <h2>Licence :</h2>
+                <ol class="niveauxlicence">
+                    <div class="btnbox"><a href="emploi-du-temps.html#l1" class="button"><li>L1 informatique</li></a></div>
+                    <div class="btnbox"><a href="emploi-du-temps.html#l2" class="button"><li>L2 informatique</li></a></div>
+                    <div class="btnbox"><a href="emploi-du-temps.html#l3isil" class="button"><li>L3 ISIL</li></a></div>
+                    <div class="btnbox"><a href="emploi-du-temps.html#l3si" class="button"><li>L3 SI</li></a></div>
+                </ol>
+
+                <h2 class="marginmaster">Master:</h2>
+                <ol class="niveauxmaster">
+                    <div class="btnbox"><a href="emploi-du-temps.html#masd" class="button"><li>Master ASD</li></a></div>
+                    <div class="btnbox"><a href="emploi-du-temps.html#misii" class="button"><li>Master ISII</li></a></div>
+                    <div class="btnbox"><a href="emploi-du-temps.html#mrse" class="button"><li>Master RSE</li></a></div>
+                </ol>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <article class="footer">
+        <section class="contact">
+        <h2>Contact :</h2>
+        <ul>
+            <li>Adresse : 02 Rue Didouche Mourad, Alger </li>
+            <li>Mail: contact@univ-alger.dz</li>
+            <li>Tél: +213 (0) 21 63 77 65</li>
+            <li>Fax: +213 (0) 21 63 78 64</li>
+        </ul>
+        <ul class="reseaux">
+            <li><a href="https://www.facebook.com/share/emCjyZn31TY5NbuR/?mibextid=LQQJ4d" target="_blank"><i class="fab fa-facebook-square" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.instagram.com/university_of_algiers_1?igsh=MTNqcG9heXU1aXM2Mg==" target="_blank"><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.youtube.com/@univ-alger1site" target="_blank"><i class="fab fa-youtube" aria-hidden="true"></i></a></li>
+        </ul>
+        </section>
+        
+        <div class="diviseurh"></div>
+
+        <section class="contact">
+            <h2>Localisation :</h2>
+            <ul>
+            <li><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3195.9726153972006!2d3.0565439999999997!3d36.771224399999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128fb25895bc9055%3A0xb52631bdd4894bb2!2s2%20Rue%20Didouche%20Mourad%2C%20Alger%20Centre%2016000!5e0!3m2!1sfr!2sdz!4v1713549284239!5m2!1sfr!2sdz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </li>
+            </ul>
+        </section>
+        </article>
+        <p>Université d’Alger 1 : Département informatique © Copyright 2024</p>
+    </footer>
+    <script>
+        var sidenav = document.getElementById("mySidenav");
+        var openBtn = document.getElementById("openBtn");
+        var closeBtn = document.getElementById("closeBtn");
+
+        openBtn.onclick = openNav;
+        closeBtn.onclick = closeNav;
+        function openNav() {
+            sidenav.classList.add("active");
+        }
+        function closeNav() {
+            sidenav.classList.remove("active");
+        }
+    </script>
+</body>
+</html>
